@@ -1,0 +1,42 @@
+section.first {
+    border: 2px solid black;
+}
+p {
+    text-align: center;
+}
+h2 {
+    text-align: center;
+}
+section.first {
+    margin: auto
+}
+hr {
+    size: 40px;
+
+}
+
+
+body {
+    width: 512px;
+   
+    margin: 0 auto;
+}
+
+
+.pagina {
+ 
+  height: 512px;
+  background: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+.contenitore {
+    
+    width: 100%; /* Occupa tutto lo spazio disponibile fino a 512px */
+    margin: 0 auto;
+}
+section.second {
+    text-align: left;
+}
+div {
+    text-align: left;
+}
